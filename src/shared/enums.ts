@@ -21,9 +21,9 @@ export enum SERVER_REQUEST {
 export enum SERVER_MESSAGE {
     /** Signals that the server wants to send a message to all the other members of that channel */
     BROADCAST = "BROADCAST",
-    /** Signals the clients that one of the session in their channel has left */
+    /** Signals the clients that one of the sessions in their channel has left */
     SESSION_LEAVE = "SESSION_LEAVE",
-    /** Signals the clients that the info (talking, mute,...) of one of the session in their channel has changed */
+    /** Signals the clients that the info (talking, mute,...) of one of the sessions in their channel has changed */
     INFO_CHANGE = "S_INFO_CHANGE",
     /** Signals clients that the channel recording state has changed */
     CHANNEL_INFO_CHANGE = "CH_INFO_CHANGE"
@@ -34,7 +34,7 @@ export enum CLIENT_REQUEST {
     CONNECT_CTS_TRANSPORT = "CONNECT_CTS_TRANSPORT",
     /** Requests the server to connect the server-to-client transport */
     CONNECT_STC_TRANSPORT = "CONNECT_STC_TRANSPORT",
-    /** Requests the creation of a consumer that is used to upload a track to the server */
+    /** Requests the creation of a producer that is used to upload a track to the server */
     INIT_PRODUCER = "INIT_PRODUCER",
     /** Requests changes to the selected recording outputs */
     SET_RECORDING = "SET_RECORDING"
